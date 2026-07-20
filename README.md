@@ -1,6 +1,6 @@
 # 🌱 Smart Farming Dashboard
 
-An intelligent web-based agricultural management system that helps farmers make informed decisions using **Machine Learning**, **Django**, and **Tableau Dashboard**. The application provides crop recommendations, crop yield prediction, interactive dashboards, and reports to support data-driven and sustainable farming. :contentReference[oaicite:0]{index=0}
+An intelligent web-based agricultural management system that helps farmers make informed decisions using **Machine Learning**, **Django**, and **Tableau Dashboard**. The application provides crop recommendations, crop yield prediction, interactive dashboards, and reports to support data-driven and sustainable farming. 
 
 ---
 ## 🌐 Live Demo
